@@ -14,7 +14,7 @@ with st.sidebar:
         menu_icon="menubutton-wide",
         default_index=0
     )
-df=pd.read_csv(r"D:\StreamlitProjects\Data\student_data.csv")
+df=pd.read_csv(r"student_data.csv")
 if(selected=="Raw Data"):
     st.subheader("📑Raw Data")
     st.dataframe(df)
